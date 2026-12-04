@@ -1,0 +1,8 @@
+seed: 42
+batch_size: 128
+epochs: 20
+learning_rate: 0.001
+val_split: 0.2
+hidden_dim: 128
+data_dir: "./data"
+output_dir: "./outputs"
